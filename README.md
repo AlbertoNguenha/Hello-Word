@@ -1,2 +1,4 @@
-# Hello-Word
+# Ola, mundo!
 Primeiro repositorio do curso de git e github
+
+Primeira altercao do projecto
